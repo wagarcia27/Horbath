@@ -152,8 +152,6 @@ Con la API en ejecución, la documentación interactiva queda en `http://localho
 
 ![Endpoints documentados en Swagger](./docs/images/swagger-endpoints.png)
 
-> Capturas en `docs/images/` (ver `docs/images/README.md`).
-
 ## Requisitos
 
 - **Node.js** 18+
